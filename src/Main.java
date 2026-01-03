@@ -26,7 +26,7 @@ public static void main(String[] args) {
         } else if (choice == 2) {
             casino.gamble();
         }
-        else 2if (choice == 3) {
+        else if (choice == 3) {
             race.participateInRace();
         }
 
